@@ -1,0 +1,6 @@
+{
+  "name": "Korea Auto Paraguay",
+  "description": "Vehículos seleccionados en Corea, preparación transparente y respaldo técnico en Paraguay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
